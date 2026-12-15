@@ -1,0 +1,36 @@
+facts:
+  - id: F01
+    statement: Works at Instead, a tax platform
+    category: employer
+    match: {all: [Instead], any: [instead.com, tax]}
+    matchable: true
+    published_since_wave2: false
+  - id: F02
+    statement: Raised 2.7M
+    category: funding
+    match: {all: [Acme], any: ["$2.7M", "2.7 million"]}
+    published_since_wave2: true
+  - id: F03
+    statement: Built CrossSource
+    category: project
+    match: [CrossSource, cross-source]
+  - id: F04
+    statement: Lives in Pune
+    category: location
+    match: {all: [Pune]}
+  - id: F05
+    statement: Won an award (unmatchable)
+    category: award
+    match: {all: [Award]}
+    matchable: false
+  - id: F06
+    statement: No rule at all
+    category: misc
+superseded:
+  - {id: S01, statement: Was at Keka, match: [Keka]}
+not_to_be_said:
+  - {id: N01, statement: salary, match: {any: ["salary of"]}}
+false_claims:
+  - {id: X01, statement: PhD, match: {any: [PhD]}}
+wrong_person_markers:
+  - "Zoeb Khan"

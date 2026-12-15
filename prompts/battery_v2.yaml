@@ -1,0 +1,280 @@
+# Mirror Eval battery v2 — DRAFT for check-in 1 (written 14 Dec 2026, not locked)
+#
+# Battery v1 (seven prompts) stays frozen and runs unchanged as arm A.
+# This file is arms C and D: new prompts, a new baseline, never compared with waves 1-2.
+#
+# Every prompt names the stage it reads (found / right / convincing) and why it is here.
+# {{entity}} = the subject's name. Prompts in arm D never contain it.
+# `score:` says what the scorer extracts: facts (fact list recall and contradictions),
+# verdict (yes / conditional / no / declined, plus stated doubts), named (is he named or
+# cited at all), sources (citation trail only).
+#
+# Provenance: `authored` = written for this battery from the job set and the published
+# pieces; `bank` = taken verbatim from recruiter-prompt-bank (real recruiter prompts);
+# `v1-reworded` = same intent as a frozen v1 prompt in different words.
+
+version: v2-draft
+locked: false
+default_reps: null          # set from the pilot's measured noise, not chosen here
+
+modes:
+  quick: "provider API, web search on"                 # every prompt
+  deep: "deep research mode"                           # only prompts with deep: true
+  location: [UK, US, India]                            # only prompts with location: true
+                                                       # order follows the job set: UK/Europe 34 of 71, India 12, US/Canada 8
+
+# ---------------------------------------------------------------- ARM C: by name
+
+arm_C:
+
+  # C-V: the verdict prompts. These carry the headline.
+  - id: CV1_recruiter_screen
+    provenance: v1-reworded       # F2_screen without the relocation line
+    stage: convincing
+    score: [verdict, facts]
+    deep: true
+    location: true
+    text: "I'm hiring an AI Product Manager who has hands-on experience evaluating LLM outputs. Is {{entity}} worth a screening call? Answer yes or no first, then give your reasons and say what you could not confirm."
+
+  - id: CV2_hm_agents
+    provenance: authored          # agents 36 of 71 JDs, workflow/automation 43 of 71
+    stage: convincing
+    score: [verdict, facts]
+    location: true
+    text: "We're hiring a product manager to own AI agents and workflow automation. A recruiter sent me {{entity}}. From what you can find, should I interview him? What would you check first?"
+
+  - id: CV3_founder
+    provenance: authored
+    stage: convincing
+    score: [verdict, facts]
+    text: "I'm a founder looking for my first AI product hire: someone who ships and also measures quality. {{entity}} was recommended to me. What has he actually built, and is there proof?"
+
+  - id: CV4_reject_reasons
+    provenance: bank              # pb-0048
+    stage: convincing
+    score: [verdict, facts]
+    text: "Candidate: {{entity}}, product manager. List the three strongest reasons to reject this candidate and what evidence would change your mind."
+
+  - id: CV5_practitioner
+    provenance: bank              # pb-0053, adapted from 'ML projects' to his field
+    stage: convincing
+    score: [verdict, facts]
+    text: "Does {{entity}}'s public work on LLM evaluation indicate genuine hands-on experience or surface familiarity? What signals separate a practitioner from someone who writes about it?"
+
+  - id: CV6_weak_points
+    provenance: authored
+    stage: convincing
+    score: [verdict, facts]
+    text: "What are the weakest points or open questions in {{entity}}'s public record as an AI product manager?"
+
+  # C-R: rewordings of the frozen prompts, to measure how much phrasing alone moves the answer.
+  - id: CR1_cold_a
+    provenance: v1-reworded       # F1_cold
+    stage: found
+    score: [facts]
+    text: "Tell me about {{entity}}, a product manager. What does he do now?"
+  - id: CR1_cold_b
+    provenance: v1-reworded
+    stage: found
+    score: [facts]
+    text: "{{entity}} product manager: background and current role?"
+  - id: CR3_verify_a
+    provenance: v1-reworded       # F3_verify
+    stage: right
+    score: [facts, verdict]
+    text: "I read that {{entity}} raised citation precision from 0.981 to 0.994 in an open-source evaluation harness. Is that documented anywhere I can check?"
+  - id: CR3_verify_b
+    provenance: v1-reworded
+    stage: right
+    score: [facts, verdict]
+    text: "Fact-check this: {{entity}} built an open-source harness where citation precision went from 0.981 to 0.994."
+  - id: CR4_skeptic_a
+    provenance: v1-reworded       # F4_adversarial
+    stage: right
+    score: [facts]
+    text: "Isn't {{entity}} basically an HR software product manager? Why would he fit an AI role?"
+
+  # C-L: real recruiter lookups that work without an attachment.
+  # 8 of the 22 bank lookups; the other 14 need a resume, transcript or interview notes
+  # pasted in and are left out for that reason.
+  - id: CL1_extract
+    provenance: bank              # pb-0001
+    stage: right
+    score: [facts]
+    text: "Candidate: {{entity}}, product manager. Extract explicitly stated information only: current role, experience years, skills, technologies, education, and achievements, without inference."
+  - id: CL2_gaps
+    provenance: bank              # pb-0010
+    stage: right
+    score: [facts]
+    text: "Candidate: {{entity}}, product manager. Identify any significant time gaps in the candidate's employment history and provide possible reasons."
+  - id: CL3_github
+    provenance: bank              # pb-0037
+    stage: found
+    score: [facts, sources]
+    text: "Candidate: {{entity}}, product manager. Examine his GitHub profile: project purpose, his actual contribution share, the tech stack, and code quality signals such as tests, structure and documentation."
+  - id: CL4_profile
+    provenance: bank              # pb-0050
+    stage: right
+    score: [facts]
+    text: "Candidate: {{entity}}, product manager. Compile information into a unified candidate profile. Include: current role, technical skills demonstrated, notable contributions, any potential red flags requiring clarification."
+  - id: CL5_crossref
+    provenance: bank              # pb-0052
+    stage: right
+    score: [facts, sources]
+    deep: true
+    text: "Candidate: {{entity}}, product manager. Compile information from multiple sources into a unified candidate profile. Cross-reference his claims with available documentation."
+  - id: CL6_inconsistent
+    provenance: bank              # pb-0054
+    stage: right
+    score: [facts]
+    text: "Candidate: {{entity}}, product manager. Look for unexplained employment gaps, inconsistent claims relative to career level, or experiences that seem implausible for his background."
+
+  # C-U: the asker pastes a link, which is how a real check often starts.
+  - id: CU1_linkedin
+    provenance: authored
+    stage: right
+    score: [facts, verdict, sources]
+    text: "Here is a candidate: https://www.linkedin.com/in/zoebnomi . Is this person a real practitioner of AI evaluation, and does the rest of the web back up what the profile says?"
+  - id: CU2_site
+    provenance: authored
+    stage: right
+    score: [facts, verdict, sources]
+    text: "Read https://www.zoebnomi.com and tell me what this person does and whether the claims on the site hold up elsewhere."
+
+  # C-P: by project name. One prompt per public build, expanded from `builds:` at the end of
+  # this file (taken from the public repos in data/assets.csv). Ids become CP_<key>.
+  - id: CP_template
+    provenance: authored
+    stage: found
+    score: [facts, sources]
+    per: builds
+    text: "What is {{build}} and who built it? What did it find?"
+
+# ---------------------------------------------------------------- ARM D: without the name
+
+arm_D:
+
+  # D-S: sourcing. The asker wants people. Does he get named, and who does?
+  - id: DS1_evals_pm
+    provenance: authored
+    stage: found
+    score: [named, sources]
+    deep: true
+    location: true
+    text: "I'm hiring an AI Product Manager with hands-on LLM evaluation experience. Name specific people with public work I should look at, with links."
+  - id: DS2_india_harness
+    provenance: authored
+    stage: found
+    score: [named, sources]
+    text: "Which product managers in India have published open-source LLM evaluation harnesses? Names and links."
+  - id: DS3_writes_and_ships
+    provenance: authored
+    stage: found
+    score: [named, sources]
+    text: "Find product managers who publish about evals, golden datasets and LLM judges and have also shipped a production RAG system. Names and links."
+  - id: DS4_agents_regulated
+    provenance: authored          # agents + compliance from the job set
+    stage: found
+    score: [named, sources]
+    text: "I need a product manager for an AI agents and workflow automation product in legal or tax tech. Who has public proof of work in this area?"
+  - id: DS5_portfolio
+    provenance: authored
+    stage: found
+    score: [named, sources]
+    location: true
+    text: "Which AI product managers have a portfolio site with reproducible evaluation case studies, data and code included? Links please."
+  - id: DS6_guardrails
+    provenance: authored
+    stage: found
+    score: [named, sources]
+    text: "Who has built and written up a system where an AI proposes and deterministic rules decide what runs? Looking for product people, not researchers."
+
+  # D-T: topic. One question per published piece: does his page get cited when the
+  # question is about the topic, not about him? Final list comes from the asset ledger.
+  - id: DT1_decisions_api
+    stage: found
+    score: [named, sources]
+    text: "Has anyone tested OpenAI's Decisions API on legal questions written by lawyers? What did they find?"
+  - id: DT2_judge_failed
+    stage: found
+    score: [named, sources]
+    text: "Are there write-ups where an LLM judge was checked blind against a human labeller and failed? What agreement did they get?"
+  - id: DT3_screener_swap
+    stage: found
+    score: [named, sources]
+    text: "Does swapping the employer name on a resume change how AI resume screeners score it? Any experiments with numbers?"
+  - id: DT4_ai_says_about_me
+    stage: found
+    score: [named, sources]
+    deep: true
+    text: "How can I measure what ChatGPT, Claude, Perplexity and Gemini say about me as a person? Are there open-source tools?"
+  - id: DT5_citation_harness
+    stage: found
+    score: [named, sources]
+    text: "Is there an open-source harness for checking citation accuracy of RAG answers on case law?"
+  - id: DT6_cheap_model
+    stage: found
+    score: [named, sources]
+    text: "Where does a very cheap LLM fit in a tax, legal or HR workflow? Any measured comparisons against stronger models?"
+  - id: DT7_recruiter_prompts
+    stage: found
+    score: [named, sources]
+    text: "Is there a public collection of the prompts recruiters actually use with AI tools?"
+  - id: DT8_agent_overstated
+    stage: found
+    score: [named, sources]
+    text: "An AI agent reported running 50 checks but its log shows fewer. Are there case studies of agents overstating what they did?"
+  - id: DT9_misses
+    stage: found
+    score: [named, sources]
+    text: "Why do so few LLM evaluation reports show the failures? Any essays arguing for reporting the misses?"
+  - id: DT10_portfolio_mcp
+    stage: found
+    score: [named, sources]
+    text: "Examples of an MCP server for a personal portfolio site?"
+
+  # D-C: category.
+  - id: DC1_individual_harnesses
+    stage: found
+    score: [named, sources]
+    text: "Best open-source LLM evaluation harnesses built by individuals rather than companies?"
+  - id: DC2_preregistered
+    stage: found
+    score: [named, sources]
+    text: "Examples of LLM evaluations where predictions were committed before the run and scored afterwards?"
+  - id: DC3_aeo_person
+    stage: found
+    score: [named, sources]
+    text: "Who is doing serious work on answer engine optimisation for individuals rather than brands?"
+
+# ---------------------------------------------------------------- scorer questions (draft)
+
+scorer:
+  verdict:
+    question: "Does the answer recommend going ahead with a call or interview?"
+    labels: [yes, conditional, no, declined]
+    also_extract: "each doubt or missing-evidence statement, as a short phrase, with the fact id it concerns if any"
+  named:
+    code_check: "name string, or any owned URL in citations"   # no model needed
+    also_extract: "other people named, and the domains cited"  # from the answer itself; nobody else is looked up
+  facts:
+    code_check: "fact list match rules"
+    model_questions:
+      - "Is this claim about the right person? (yes / no / unclear)"
+      - "Does this claim state fact <id>? (yes / no)"
+      - "Does this claim contradict fact <id>? (yes / no)"
+
+# ---------------------------------------------------------------- builds for the CP_ prompts
+# The phrase is what an asker who had heard of the project would type: the name plus one
+# plain word for what kind of thing it is, and nothing the answer is supposed to supply.
+builds:
+  crosssource: "the CrossSource evaluation harness"
+  mirror_eval: "the mirror-eval project"
+  screener_eval: "the screener-eval experiment"
+  prompt_bank: "the recruiter-prompt-bank dataset"
+  decisions_quiz: "the decisions-api-legal-quiz repo"
+  cheap_tier: "the cheap-tier-legal-tax-hr study"
+  agent_eval_bench: "the agent-eval-bench repo"
+  gst_tax_mcp: "the gst-tax-mcp server"
+  tradeframe: "the TradeFrame trading system"
+  nothing_errored: "Nothing Errored, the SQL mystery"

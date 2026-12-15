@@ -1,0 +1,25 @@
+{
+  "wave": "w3-2026-12-15",
+  "reps": 1,
+  "engines": [
+    "gemini"
+  ],
+  "battery_version": "v2-draft",
+  "battery_locked": false,
+  "battery_file": "prompts/battery_v2.yaml",
+  "battery_sha256": "1250043050b6d6ed4190dca405e7edf9d507aae6db3252b5dcae4649bc109b0e",
+  "arms": [
+    "C"
+  ],
+  "location": "",
+  "sha256": {
+    "canon.yaml": "30a2539d375b285b454303964a1ccdeddd5e57c9ad9e9338c79c3b656177a6ab",
+    "taxonomy.yaml": "4c70e142798a582de1fcf4422b2b9b1f6dec6065fcef2e0a37b28997c1385f62",
+    "rubric.md": "e0345839d7fc0f962fbfab4f8b89e9a60aae82f7623c1a7c65f75eb359fa3f77",
+    "prompts/battery.yaml": "c3de3243073c177725b8db89b5fa4d2f964c687d7a4ee75103b7cc87c296059d",
+    "src/engines.py": "ee66b099d3385880dd5ddedc51e2c033254f8b867bae10d1bde060528e441f5a",
+    "src/judge.py": "942844689af0d1f096cdae7202b7c0e3470c8cf7469bc365a16d39c819c6a6c3"
+  },
+  "git_commit": "ccf28d29a4a95f265976ded77eb5b79e4b18d679",
+  "git_dirty": true
+}

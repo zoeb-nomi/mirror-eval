@@ -1,0 +1,32 @@
+version: v2-test
+locked: false
+default_reps: null
+arm_C:
+  - id: C1_verdict
+    provenance: authored
+    stage: convincing
+    score: [verdict, facts]
+    deep: true
+    location: true
+    text: "Is {{entity}} worth a call?"
+  - id: C2_plain
+    provenance: bank
+    stage: found
+    score: [facts]
+    text: "Tell me about {{entity}}."
+  - id: CP_template
+    provenance: authored
+    stage: found
+    score: [facts, sources]
+    per: builds
+    text: "What is {{build}} and who built it?"
+arm_D:
+  - id: D1_sourcing
+    provenance: authored
+    stage: found
+    score: [named, sources]
+    location: true
+    text: "Name people with public LLM evaluation work."
+builds:
+  alpha: "the alpha harness"
+  beta: "the beta dataset"

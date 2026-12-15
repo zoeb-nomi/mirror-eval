@@ -129,13 +129,20 @@ def _dedupe(cites: list[dict]) -> list[dict]:
 
 
 # --------------------------------------------------------------------------- OpenAI
-def probe_openai(question: str, mode: Mode, model: str | None = None) -> Probe:
-    """OpenAI Responses API. Search via the built-in `web_search` tool."""
+def probe_openai(question: str, mode: Mode, model: str | None = None,
+                 location: dict | None = None) -> Probe:
+    """OpenAI Responses API. Search via the built-in `web_search` tool.
+
+    `location` (v2 runs only): a `user_location` object, e.g. {"type": "approximate",
+    "country": "GB"}. None leaves the request exactly as it was in wave 2.
+    """
     model = model or MODELS["chatgpt"]
     p = Probe(engine="chatgpt", model=model, mode=mode, prompt_id="", question=question)
     body: dict = {"model": model, "input": question}
     if mode == "search":
         body["tools"] = [{"type": "web_search"}]
+        if location:
+            body["tools"][0]["user_location"] = location
 
     t0 = time.time()
     try:
@@ -169,8 +176,12 @@ def probe_openai(question: str, mode: Mode, model: str | None = None) -> Probe:
 
 
 # ------------------------------------------------------------------------ Anthropic
-def probe_anthropic(question: str, mode: Mode, model: str | None = None) -> Probe:
-    """Anthropic Messages API. Search via the `web_search` server tool (GA, no beta header)."""
+def probe_anthropic(question: str, mode: Mode, model: str | None = None,
+                    location: dict | None = None) -> Probe:
+    """Anthropic Messages API. Search via the `web_search` server tool (GA, no beta header).
+
+    `location` (v2 runs only): a `user_location` object on the tool. None = unchanged.
+    """
     model = model or MODELS["claude"]
     p = Probe(engine="claude", model=model, mode=mode, prompt_id="", question=question)
     body: dict = {
@@ -180,6 +191,8 @@ def probe_anthropic(question: str, mode: Mode, model: str | None = None) -> Prob
     }
     if mode == "search":
         body["tools"] = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 6}]
+        if location:
+            body["tools"][0]["user_location"] = location
 
     t0 = time.time()
     try:
@@ -269,8 +282,13 @@ def _resolve_grounding_uri(uri: str, title: str) -> str:
         return _REDIRECT_CACHE[uri]
     resolved = ""
     try:
-        resolved = str(httpx.head(uri, follow_redirects=True,
-                                  timeout=httpx.Timeout(20.0)).url)
+        # Read where Google's redirect points without visiting the page itself: one hop,
+        # no request to the cited site. Only if there is no Location header, follow it.
+        r = httpx.head(uri, follow_redirects=False, timeout=httpx.Timeout(20.0))
+        resolved = r.headers.get("location") or ""
+        if not resolved:
+            resolved = str(httpx.head(uri, follow_redirects=True,
+                                      timeout=httpx.Timeout(20.0)).url)
     except Exception:                                         # noqa: BLE001
         resolved = ""
     if not resolved or "grounding-api-redirect" in resolved:

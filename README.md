@@ -1,5 +1,7 @@
 # mirror-eval
 
+By [Zoeb Nomi](https://www.zoebnomi.com/?utm_source=github&utm_medium=readme&utm_campaign=mirror-eval), AI product manager. Case study: [zoebnomi.com/mirror-eval](https://www.zoebnomi.com/mirror-eval/?utm_source=github&utm_medium=readme&utm_campaign=mirror-eval).
+
 **An evaluation harness for what AI search engines say about a person — and whether you can change it.**
 
 Ask ChatGPT, Claude, Perplexity, and Gemini the same questions about someone, repeatedly.
@@ -15,7 +17,28 @@ numbers cannot support.
 
 ---
 
-## Status — 2026-09-04
+## Status: 2026-12-15
+
+Wave 3 ran on 14 and 15 December 2026: 354 search answers across ChatGPT, Claude, Perplexity, Gemini and, for the first time, Grok. Battery v1 was repeated unchanged at fewer repeats; battery v2 adds 29 questions that name the person and 19 that do not. Full report: [`reports/wave3-2026-12-15.md`](reports/wave3-2026-12-15.md). What wave 4 must test, with predictions: [`NEXT_WAVE.md`](NEXT_WAVE.md).
+
+**Answers citing each source, battery v1, search on, W2 → W3:**
+
+| Engine | Site | GitHub |
+|---|---|---|
+| ChatGPT | 54 of 63 → 30 of 33 | 25 of 63 → 8 of 33 |
+| Claude | 0 of 63 → 0 of 21 | 0 of 63 → 15 of 21 |
+| Perplexity | 63 of 63 → 33 of 33 | 0 of 63 → 33 of 33 |
+| Gemini | 63 of 63 → 20 of 21 | 32 of 63 → 3 of 21 |
+
+What wave 3 found:
+
+- **Claude's zero has a cause.** Its search is backed by Brave's index, which held one page of the site (Google held 30 to 40). Claude's first result for the name was a repository README. All 47 pages were submitted to Brave on 15 December.
+- **Credit follows the first lines of the README.** Engines named the author for every project whose README names him at the top, and for none of the two whose README did not, this one included.
+- **Posts were not cited.** 94 LinkedIn and X posts since September, none cited in 354 answers. Case studies (3 of 4), essays (4 of 6) and repositories (13 of 18) were.
+- **The verdict did not move.** "Worth a screening call?" got "yes, if you can confirm" in 30 of 30 answers in wave 2 and 13 of 13 in wave 3 from three engines, for the same reason each time: the results are self-reported.
+- **Two LLM judges agreed on 71 to 82% of labels**, so every judged number is still a band.
+
+## Status — 2026-09-04 (wave 2; wave 3 is above)
 
 Wave 2 (lift) ran 2026-09-04, a month after the 2026-08-06 baseline, on the identical battery v1, canon, and composition: 332 probes per wave (83/engine × 4; 63 search-mode + 20 knowledge-mode). Both waves are now judged by the same config — `claude-haiku-4-5-20251001` + `gemini-3.8-flash` — because wave 1 was re-judged with it; its judge snapshots were never recorded, so re-judging was the only way to make the waves comparable.
 
