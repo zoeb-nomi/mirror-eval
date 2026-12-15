@@ -1,0 +1,6 @@
+engine,by_name_answers,cites_site,cites_github,cites_linkedin,cites_x,cites_any_own_page,right_person,right_person_scored,key_facts_per_answer,key_facts_ever_stated,answers_with_a_wrong_or_old_claim,verdict_yes,verdict_conditional,verdict_no,verdict_declined,project_answers_crediting_him,no_name_answers,no_name_names_him,no_name_cites_own_page
+chatgpt,38,74%,55%,11%,0%,87%,68%,38,6.3,36 of 58,13%,1,11,0,0,45%,18,17%,22%
+claude,19,5%,63%,53%,0%,63%,53%,19,4.3,20 of 58,63%,1,2,0,3,40%,9,11%,11%
+perplexity,38,100%,100%,79%,0%,100%,68%,38,4.3,27 of 58,8%,2,10,0,0,50%,38,11%,26%
+gemini,19,100%,16%,0%,0%,100%,63%,19,9.1,38 of 58,11%,1,3,0,2,70%,0,,
+grok,7,100%,57%,57%,86%,100%,86%,7,14.4,33 of 58,0%,0,4,2,0,,0,,

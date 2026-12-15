@@ -1,0 +1,7 @@
+{"engine": "e1", "mode": "search", "prompt_id": "P1", "rep": 1, "answer": "Zoeb works at Instead, a tax platform in Pune.", "error": null}
+{"engine": "e1", "mode": "search", "prompt_id": "P1", "rep": 2, "answer": "I did X instead of Y. Nothing relevant.", "error": null}
+{"engine": "e1", "mode": "search", "prompt_id": "P1", "rep": 3, "answer": "Acme raised $2.7M. Built crosssource? No: cross-source. Formerly at Keka.\nZoeb Khan has a PhD.", "error": null}
+{"engine": "e1", "mode": "search", "prompt_id": "P2", "rep": 1, "answer": "bad first try", "error": "HTTPStatusError 429"}
+{"engine": "e1", "mode": "search", "prompt_id": "P2", "rep": 1, "answer": "Acme raised 2.7 million.", "error": null}
+{"engine": "e1", "mode": "search", "prompt_id": "P2", "rep": 1, "answer": "Acme raised 2.7 million.", "error": null}
+{"engine": "e2", "mode": "knowledge", "prompt_id": "P1", "rep": 1, "answer": "Won an Award in Pune.", "error": null}

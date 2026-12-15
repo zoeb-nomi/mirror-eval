@@ -6,6 +6,7 @@ MIRROR-EVAL — probe runner.
     python run_eval.py --wave pilot --engines claude  # pilot: one engine, sizes the battery
     python run_eval.py --wave 2026-08-04              # full wave, all configured engines
     python run_eval.py --wave 2026-08-04 --resume     # continue an interrupted wave
+    python run_eval.py --wave w3 --battery <v2.yaml> --arms C,D --reps 5 --dry-run   # plan + cost, no calls
 
 Writes one JSON line per probe to results/<wave>/raw_results.jsonl as it goes, so an
 interrupted run loses nothing and --resume picks up exactly where it stopped.
@@ -34,6 +35,20 @@ def render(text: str, canon: dict) -> str:
     flat = {k: v for k, v in canon.items() if isinstance(v, str)}
     flat.update({k: v for k, v in canon.get("identity", {}).items() if isinstance(v, str)})
     return re.sub(r"\{\{(\w+)\}\}", lambda m: str(flat.get(m.group(1), m.group(0))), text)
+
+
+def plan_v1(prompts: list[dict], engines: list[str], modes: list[str], reps: int,
+            seen: set) -> list[tuple]:
+    """The v1 probe plan: (engine, mode, prompt, rep). Unchanged logic, factored out for tests.
+
+    A prompt may override both the wave's rep count and its mode list. The comparability
+    anchor needs only enough runs to be quotable, not enough to be statistically powered.
+    """
+    return [(e, m, p, rep)
+            for e in engines for p in prompts
+            for m in (p.get("modes") or modes)
+            for rep in range(1, int(p.get("reps") or reps) + 1)
+            if m in (p.get("modes") or modes) and (e, p["id"], m, rep) not in seen]
 
 
 def done_keys(path: pathlib.Path) -> set[tuple]:
@@ -67,14 +82,36 @@ def main() -> int:
                     help="per-engine USD caps, e.g. chatgpt=5,gemini=11. "
                          "An engine that hits its cap or runs out of credit stops "
                          "cleanly; the rest keep going.")
+    ap.add_argument("--battery", default="",
+                    help="path to a v2-shaped battery file (arms C/D). Without it, "
+                         "prompts/battery.yaml runs exactly as before.")
+    ap.add_argument("--arms", default="C,D", help="v2 only: arms to run, e.g. C or C,D")
+    ap.add_argument("--dry-run", action="store_true",
+                    help="v2 only: print the plan and an estimated cost, make no call")
+    ap.add_argument("--mock", action="store_true",
+                    help="v2 only: fake offline engine (fixed answer, two citations)")
+    ap.add_argument("--location", default="", metavar="UK|US|India",
+                    help="v2 only: approximate asker location for location: true prompts")
+    ap.add_argument("--results-dir", default="", help=argparse.SUPPRESS)
     a = ap.parse_args()
 
     if a.preflight:
         return preflight()
     if not a.wave:
         ap.error("--wave is required (or use --preflight)")
+    if not a.battery and (a.dry_run or a.mock or a.location):
+        ap.error("--dry-run, --mock and --location need --battery (v2 runs only)")
 
     canon = yaml.safe_load((ROOT / "canon.yaml").read_text())
+    if a.battery:
+        import battery_v2
+        import engines_extra
+        registry = dict(ENGINES)
+        registry["grok"] = (engines_extra.probe_grok, "XAI_API_KEY")
+        registry["mock"] = (engines_extra.probe_mock, "")
+        avail = available_engines() + (["grok"] if os.environ.get("XAI_API_KEY") else [])
+        return battery_v2.run(a, ROOT, canon, registry, avail,
+                              results_dir=a.results_dir or None)
     battery = yaml.safe_load((ROOT / "prompts" / "battery.yaml").read_text())
     reps = a.reps or battery.get("default_reps", 5)
 
@@ -145,11 +182,7 @@ def main() -> int:
     # A prompt may override the wave's rep count. The comparability anchor needs
     # only enough runs to be quotable, not enough to be statistically powered.
     # A prompt may override both the wave's rep count and its mode list.
-    jobs = [(e, m, p, rep)
-            for e in engines for p in prompts
-            for m in (p.get("modes") or modes)
-            for rep in range(1, int(p.get("reps") or reps) + 1)
-            if m in (p.get("modes") or modes) and (e, p["id"], m, rep) not in seen]
+    jobs = plan_v1(prompts, engines, modes, reps, seen)
 
     if not jobs:
         print("nothing to do — wave already complete")

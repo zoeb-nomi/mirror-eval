@@ -1,0 +1,15 @@
+channel,type,pages,cited_at_least_once,new_since_sept,new_cited_at_least_once
+github,profile,1,1,0,0
+github,repo,18,13,11,8
+linkedin,post,35,0,35,0
+linkedin,profile,1,1,0,0
+registry,doi,2,0,1,0
+registry,profile,2,1,0,0
+site,case_study,4,3,4,3
+site,essay,6,4,6,4
+site,home,1,1,1,1
+site,note,28,6,28,6
+site,page,8,5,8,5
+third_party,profile,1,1,0,0
+x,post,62,0,59,0
+x,profile,1,1,0,0

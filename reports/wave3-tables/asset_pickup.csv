@@ -1,0 +1,171 @@
+asset_id,channel,type,title,published_date,since_wave2,chatgpt,claude,perplexity,gemini,grok,answers_citing,engines_citing,url
+site-home,site,home,Zoeb Nomi · AI Product Manager for agents and LLM workflows,2026-12-06,yes,34,0,62,30,6,132,4,https://www.zoebnomi.com/
+site-about,site,page,About Zoeb Nomi,2026-12-06,yes,2,0,54,38,7,101,4,https://www.zoebnomi.com/about/
+tp-topmate,third_party,profile,Topmate profile,,,1,38,39,13,7,98,5,https://topmate.io/zoebnomi
+gh-profile,github,profile,zoeb-nomi (GitHub profile),,,10,0,79,0,2,91,3,https://github.com/zoeb-nomi
+gh-crosssource,github,repo,crosssource,2026-07-31,no,29,19,35,1,3,87,5,https://github.com/zoeb-nomi/crosssource
+li-profile,linkedin,profile,Zoeb Nomi (LinkedIn profile),,,0,21,58,0,0,79,2,https://www.linkedin.com/in/zoebnomi
+reg-orcid,registry,profile,ORCID 0009-0004-6287-6152,,,0,0,49,0,0,49,1,https://orcid.org/0009-0004-6287-6152
+gh-mirror-eval,github,repo,mirror-eval,2026-08-07,no,5,8,25,0,0,38,3,https://github.com/zoeb-nomi/mirror-eval
+site-case-crosssource,site,case_study,CrossSource: RAG citation evaluation,2026-10-04,yes,14,0,0,17,5,36,3,https://www.zoebnomi.com/crosssource/
+gh-screener-eval,github,repo,screener-eval,2026-09-11,yes,6,6,13,4,4,33,5,https://github.com/zoeb-nomi/screener-eval
+gh-zoebnomi-mcp,github,repo,zoebnomi-mcp,2026-11-20,yes,3,10,15,0,0,28,3,https://github.com/zoeb-nomi/zoebnomi-mcp
+gh-zoeb-nomi,github,repo,zoeb-nomi,2026-08-02,no,0,27,0,0,0,27,1,https://github.com/zoeb-nomi/zoeb-nomi
+gh-portfolio,github,repo,Portfolio,2026-01-25,no,0,19,0,3,0,22,2,https://github.com/zoeb-nomi/Portfolio
+site-case-screener-eval,site,case_study,screener-eval: what LLM résumé screeners reward,2026-10-05,yes,6,0,6,10,0,22,3,https://www.zoebnomi.com/screener-eval/
+gh-recruiter-prompt-bank,github,repo,recruiter-prompt-bank,2026-09-28,yes,2,4,12,0,0,18,3,https://github.com/zoeb-nomi/recruiter-prompt-bank
+site-essay-nobody-reports-the-misses,site,essay,Nobody Reports the Misses: Counting False Passes in AI,2026-10-04,yes,0,0,11,6,0,17,2,https://www.zoebnomi.com/writing/nobody-reports-the-misses/
+gh-decisions-api-legal-quiz,github,repo,decisions-api-legal-quiz,2026-10-08,yes,2,4,6,0,0,12,3,https://github.com/zoeb-nomi/decisions-api-legal-quiz
+site-page-mcp,site,page,zoebnomi-mcp: a citation check any agent can call,2026-11-21,yes,2,0,0,9,0,11,2,https://www.zoebnomi.com/mcp/
+x-profile,x,profile,X profile @zoeb_nomi,,,0,0,5,0,6,11,2,https://x.com/zoeb_nomi
+site-essay-decisions-api-legal-quiz,site,essay,"OpenAI's Decisions API, quizzed by lawyers",2026-10-08,yes,4,3,0,3,0,10,3,https://www.zoebnomi.com/writing/decisions-api-legal-quiz/
+site-page-writing-index,site,page,Writing,2026-11-12,yes,1,0,2,6,0,9,3,https://www.zoebnomi.com/writing/
+site-note-confident-no,site,note,242 answers at 0.1 or less. The lawyers said yes to 41.,2026-10-29,yes,0,0,0,3,4,7,2,https://www.zoebnomi.com/notes/confident-no/
+gh-cheap-tier-legal-tax-hr,github,repo,cheap-tier-legal-tax-hr,2026-10-16,yes,0,2,4,0,0,6,2,https://github.com/zoeb-nomi/cheap-tier-legal-tax-hr
+site-note-taxonomy-miss,site,note,I set the floor at 60%. Agreement came in at 35.,2026-10-09,yes,0,0,6,0,0,6,1,https://www.zoebnomi.com/notes/taxonomy-miss/
+gh-gst-tax-mcp,github,repo,gst-tax-mcp,2026-11-13,yes,1,0,4,0,0,5,2,https://github.com/zoeb-nomi/gst-tax-mcp
+site-case-mirror-eval,site,case_study,mirror-eval: what AI search says about a person,2026-10-04,yes,3,0,0,0,0,3,1,https://www.zoebnomi.com/mirror-eval/
+site-note-vendor-voice,site,note,"Labels: hiring manager 3 of 239, vendor 173.",2026-10-09,yes,0,0,2,1,0,3,2,https://www.zoebnomi.com/notes/vendor-voice/
+gh-agent-eval-bench,github,repo,agent-eval-bench,2026-11-12,yes,2,0,0,0,0,2,1,https://github.com/zoeb-nomi/agent-eval-bench
+gh-authentic8-social-media-manager,github,repo,authentic8-social-media-manager,2026-12-05,yes,0,2,0,0,0,2,1,https://github.com/zoeb-nomi/authentic8-social-media-manager
+site-essay-the-bus-stop-nobody-notices,site,essay,The bus stop nobody notices,2026-09-29,yes,0,0,2,0,0,2,1,https://www.zoebnomi.com/writing/the-bus-stop-nobody-notices/
+site-note-six-cases,site,note,Wrong answers get caught. Missed items do not.,2026-11-06,yes,0,0,0,2,0,2,1,https://www.zoebnomi.com/notes/six-cases/
+gh-tradeframe,github,repo,tradeframe,2026-08-17,no,1,0,0,0,0,1,1,https://github.com/zoeb-nomi/tradeframe
+site-builds,site,page,Builds,2026-12-06,yes,1,0,0,0,0,1,1,https://www.zoebnomi.com/builds/
+site-essay-judge-caught-a-bug,site,essay,The judge caught a bug I didn't,2026-10-04,yes,0,0,0,0,1,1,1,https://www.zoebnomi.com/writing/the-judge-caught-a-bug/
+site-note-silence-is-information,site,note,One run took 59 ms. The log said success.,2026-10-09,yes,0,0,0,1,0,1,1,https://www.zoebnomi.com/notes/silence-is-information/
+site-note-the-0-9-threshold,site,note,"At 0.9 confidence, 47 of 377 were wrong.",2026-10-13,yes,0,0,0,1,0,1,1,https://www.zoebnomi.com/notes/the-0-9-threshold/
+site-page-order-in-the-court,site,page,Order in the Court: a five-minute game about an AI that passes every check,2026-12-11,yes,0,0,0,1,0,1,1,https://www.zoebnomi.com/order-in-the-court/
+gh-awesome-evals,github,repo,awesome-evals,2026-08-20,no,0,0,0,0,0,0,0,https://github.com/zoeb-nomi/awesome-evals
+gh-eyecite,github,repo,eyecite,2026-10-19,yes,0,0,0,0,0,0,0,https://github.com/zoeb-nomi/eyecite
+gh-fig,github,repo,fig,2026-01-26,no,0,0,0,0,0,0,0,https://github.com/zoeb-nomi/fig
+gh-shop-manager,github,repo,shop-manager,2026-11-22,yes,0,0,0,0,0,0,0,https://github.com/zoeb-nomi/shop-manager
+gh-tax-calc-bench,github,repo,tax-calc-bench,2026-10-19,yes,0,0,0,0,0,0,0,https://github.com/zoeb-nomi/tax-calc-bench
+li-extra-00998400,linkedin,post,"83% to 93% of support queries resolved, every injected instruction refused, and ",2026-11-17,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7528434707600998400/
+li-extra-15040769,linkedin,post,"I gave OpenAI's new Decisions API a quiz written by lawyers, then marked it like",2026-10-09,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7514180476715040769/
+li-extra-31054080,linkedin,post,False hallucination alarms on my support agent: 26 in 100 down to 2 in 100. The ,2026-11-23,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7530609005531054080/
+li-extra-36382208,linkedin,post,This prompt was good enough to keep. I threw it out anyway. Can you provide an i,2026-10-22,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7519012428236382208/
+li-extra-46844418,linkedin,post,"A judge note on one of Claude's September answers about me: ""cites mostly irrele",2026-11-10,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7525897863046844418/
+li-extra-66622464,linkedin,post,"While hand-checking my LLM judge, I reached a claim that read, in full: "","" The ",2026-10-08,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7513872311666622464/
+li-extra-93391360,linkedin,post,Two judge models from different model families now agree on 84 to 98% of their s,2026-11-20,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7529522007093391360/
+li-extra-97572096,linkedin,post,"40 out of 40, and every answer comes with the notification it rests on. I built ",2026-11-15,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7527709500397572096/
+li-p03,linkedin,post,Claude cited my site on 0 of 63 probes. Twice.,2026-10-11,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7515026148804743168/
+li-p04,linkedin,post,"At 0.9 confidence, 47 of 377 were wrong.",2026-10-13,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7515751076076220416/
+li-p05,linkedin,post,"One resume, one posting: 28 and reject, 79 and advance.",2026-10-15,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7516475938910658560/
+li-p06,linkedin,post,Six of 25 answers never came back from search.,2026-10-17,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7517200340937687040/
+li-p07,linkedin,post,21 of 94 hearsay items came back refused.,2026-11-28,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7532420885710798848/
+li-p08,linkedin,post,"Two judges, 40 blind labels. Matches: 3 and 12.",2026-10-20,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7518287770813911040/
+li-p09,linkedin,post,"444 collected, 239 kept. The 205 rejects are public.",2026-10-23,yes,0,0,0,0,0,0,0,
+li-p10,linkedin,post,Two levers that did not move. One that did.,2026-10-26,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7520462746736361472/
+li-p11,linkedin,post,I wrote 11 predictions before the run. Three missed.,2026-10-29,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7521549751285186561/
+li-p12,linkedin,post,242 answers at 0.1 or less. The lawyers said yes to 41.,2026-11-01,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7522636100213952512/
+li-p13,linkedin,post,Three parsers lost the same three fields. The links.,2026-11-04,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7523723674730868736/
+li-p14,linkedin,post,Same default model writes and judges. 15 labels.,2026-11-07,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7524810774091825152/
+li-p15,linkedin,post,Poisoned sources: 79 to 11. A data broker: 0 to 74.,2026-11-04,yes,0,0,0,0,0,0,0,
+li-p16,linkedin,post,Wrong answers get caught. Missed items do not.,2026-11-13,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7526984801225084928/
+li-p17,linkedin,post,"13 of 63, then 63 of 63. A cluster of changes.",2026-12-01,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7533507988616306689/
+li-p18,linkedin,post,One screener's default was reject. The other's was hold.,2026-12-04,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7534594897895493632/
+li-p19,linkedin,post,"Two prompts, 25 questions: two fewer wrong passages.",2026-12-07,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7535682075119681536/
+li-p20,linkedin,post,"What AI screeners say they check: 14, 9, 7, 4, nothing.",2026-12-10,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7536769200057503744/
+li-p21,linkedin,post,One run took 59 ms. The log said success.,2026-11-16,yes,0,0,0,0,0,0,0,
+li-p22,linkedin,post,I set the floor at 60%. Agreement came in at 35.,2026-11-18,yes,0,0,0,0,0,0,0,
+li-p23,linkedin,post,"Same cell, two runs: 62.0 and 47.2. Five calls each.",2026-11-20,yes,0,0,0,0,0,0,0,
+li-p25,linkedin,post,224 answers at exactly 0 or 1. Eighteen were wrong.,2026-11-22,yes,0,0,0,0,0,0,0,
+li-p27,linkedin,post,"Labels: hiring manager 3 of 239, vendor 173.",2026-11-24,yes,0,0,0,0,0,0,0,
+li-p30,linkedin,post,The eval cost two cents. The day was the budget.,2026-11-26,yes,0,0,0,0,0,0,0,
+li-p31,linkedin,post,My site fails CI unless it still says 74 things.,2026-11-28,yes,0,0,0,0,0,0,0,
+li-p32,linkedin,post,The benchmark's one-liner: 1 of 9. Four sentences: 3 of 8.,2026-11-30,yes,0,0,0,0,0,0,0,
+li-p33,linkedin,post,"Where a 10-cent model goes in tax, legal, HR",2026-10-16,yes,0,0,0,0,0,0,0,https://www.linkedin.com/feed/update/urn:li:activity:7516845456975462401/
+reg-wikidata,registry,profile,Wikidata Q141108023,,,0,0,0,0,0,0,0,https://www.wikidata.org/wiki/Q141108023
+reg-zenodo-crosssource-concept,registry,doi,"CrossSource (Zenodo, all versions)",,,0,0,0,0,0,0,0,https://doi.org/10.5281/zenodo.21969577
+reg-zenodo-crosssource-v0-3,registry,doi,CrossSource v0.3 (Zenodo version DOI),2026-10-20,yes,0,0,0,0,0,0,0,https://doi.org/10.5281/zenodo.23493797
+site-case-nothing-errored,site,case_study,Nothing Errored: an agent whose console showed no errors,2026-12-06,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/nothing-errored/
+site-essay-eval-harness-at-my-own-reflection,site,essay,I pointed an eval harness at my own reflection,2026-10-04,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/writing/eval-harness-at-my-own-reflection/
+site-essay-two-levers-that-did-not-move,site,essay,"885 screenings, two levers that did not move",2026-10-04,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/writing/two-levers-that-did-not-move/
+site-note-444-to-239,site,note,"444 collected, 239 kept. The 205 rejects are public.",2026-10-23,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/444-to-239/
+site-note-baseline-vs-strict,site,note,"Two prompts, 25 questions: two fewer wrong passages.",2026-10-09,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/baseline-vs-strict/
+site-note-cheap-tier-workflows,site,note,"Where a 10-cent model goes in tax, legal, HR",2026-10-16,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/cheap-tier-workflows/
+site-note-claude-zero-of-63,site,note,Claude cited my site on 0 of 63 probes. Twice.,2026-10-11,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/claude-zero-of-63/
+site-note-eleven-predictions,site,note,I wrote 11 predictions before the run. Three missed.,2026-10-27,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/eleven-predictions/
+site-note-exactly-zero-or-one,site,note,224 answers at exactly 0 or 1. Eighteen were wrong.,2026-10-09,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/exactly-zero-or-one/
+site-note-five-parsers,site,note,Three parsers lost the same three fields. The links.,2026-10-31,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/five-parsers/
+site-note-hearsay-prompt,site,note,The benchmark's one-liner: 1 of 9. Four sentences: 3 of 8.,2026-10-09,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/hearsay-prompt/
+site-note-hearsay-refusals,site,note,21 of 94 hearsay items came back refused.,2026-10-19,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/hearsay-refusals/
+site-note-judges-vs-blind-labels,site,note,"Two judges, 40 blind labels. Matches: 3 and 12.",2026-10-21,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/judges-vs-blind-labels/
+site-note-my-own-counter-was-wrong,site,note,My own counter was wrong. Link is inside LinkedIn.,2026-10-09,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/my-own-counter-was-wrong/
+site-note-same-model-generates-and-judges,site,note,Same default model writes and judges. 15 labels.,2026-11-02,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/same-model-generates-and-judges/
+site-note-seventy-four-strings,site,note,My site fails CI unless it still says 74 things.,2026-10-09,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/seventy-four-strings/
+site-note-six-of-25-never-retrieved,site,note,Six of 25 answers never came back from search.,2026-10-17,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/six-of-25-never-retrieved/
+site-note-two-cents,site,note,The eval cost two cents. The day was the budget.,2026-10-09,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/two-cents/
+site-note-two-levers-that-did-not-move,site,note,Two levers that did not move. One that did.,2026-10-25,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/two-levers-that-did-not-move/
+site-note-two-screeners-22-point-gap,site,note,"One resume, one posting: 28 and reject, 79 and advance.",2026-10-15,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/two-screeners-22-point-gap/
+site-note-vendor-criteria,site,note,"What AI screeners say they check: 14, 9, 7, 4, nothing.",2026-10-09,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/vendor-criteria/
+site-note-verdict-modes,site,note,One screener's default was reject. The other's was hold.,2026-11-10,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/verdict-modes/
+site-note-what-changed-aug-to-sep,site,note,"13 of 63, then 63 of 63. A cluster of changes.",2026-11-08,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/what-changed-aug-to-sep/
+site-note-what-five-reps-can-say,site,note,"Same cell, two runs: 62.0 and 47.2. Five calls each.",2026-10-09,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/what-five-reps-can-say/
+site-note-zoominfo-0-to-74,site,note,Poisoned sources: 79 to 11. A data broker: 0 to 74.,2026-11-04,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/notes/zoominfo-0-to-74/
+site-page-design,site,page,How this site is built,2026-11-19,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/design/
+site-page-design-components,site,page,The components,2026-11-19,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/design/components/
+site-page-order-in-the-court-how,site,page,How I made Order in the Court,2026-12-11,yes,0,0,0,0,0,0,0,https://www.zoebnomi.com/order-in-the-court/how-i-made-it/
+x-extra-05822846,x,post,The first prediction: my site cited on fewer than 25% of search probes. Actual: ,2026-10-27,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2115088632805822846
+x-extra-06354264,x,post,On one posting the swap dropped the score 23 points; single postings swung from ,2026-10-25,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2114363855606354264
+x-extra-18380075,x,post,Dispossible,2026-09-14,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2099474154718380075
+x-extra-18524083,x,post,"gst-tax-mcp: nine Indian GST tools over MCP. Registration check, HSN/SAC rate on",2026-11-16,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2122328842618524083
+x-extra-19523615,x,post,"So, apparently AxisBank knows that it spams you and its your problem to stop the",2026-08-08,no,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2086136877619523615
+x-extra-21773287,x,post,The two resume-specific parsers: 7 right and 12 wrong; 2 right and 22 garbled. O,2026-10-31,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2116538186121773287
+x-extra-29194639,x,post,"The 40 were built hard: 16 judge disagreements, 12 high-impact, 12 clean. Exact ",2026-10-21,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2112914303129194639
+x-extra-30816370,x,post,The model could not cite what it never saw. On one of them it stated the rule an,2026-10-17,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2111464754430816370
+x-extra-31305624,x,post,@AnthropicAI does the new orchestrator architecture get stuck on long horizon ta,2026-12-06,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2129319889731305624
+x-extra-35039326,x,post,"90% claude exhausted by Thursday, scared for the weekend. May have to talk to hu",2026-08-14,no,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2088154332135039326
+x-extra-35868705,x,post,@zomato what kind of fucked up support is this Looting people of their money,2026-10-04,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2106736585735868705
+x-extra-41415551,x,post,A 5 minute game for people who are in the deep ends Order in the Court: a five-m,2026-12-13,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2131998932641415551
+x-extra-44721449,x,post,18 of the 21 refused items carry the label no derived from the label counts. Sco,2026-10-19,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2112189527544721449
+x-extra-45126208,x,post,The prompt set no rule for the three words. So each model's hold means what that,2026-11-10,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2120162062345126208
+x-extra-49500117,x,post,"claude-haiku-4-5 vs gpt-5-mini, same prompt, 5 or 6 calls per posting each, 232 ",2026-10-15,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2110739976149500117
+x-extra-56801696,x,post,"One subject, two waves, engine versions not verifiably frozen. Two zeros: the en",2026-10-11,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2109290426456801696
+x-extra-61245642,x,post,"So I built agent-eval-bench: a LangGraph support agent with six tools, 50 simula",2026-11-18,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2123053623261245642
+x-extra-61540035,x,post,"Which change did it? No idea. They went out together, one subject, engine versio",2026-11-08,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2119437284361540035
+x-extra-61842626,x,post,Youtube vibecoding,2026-09-09,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2097649348561842626
+x-extra-67391822,x,post,"Citation counts, not probes, one name, two waves. Does that wave score as a win?",2026-11-04,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2117987737567391822
+x-extra-69752033,x,post,The pages can change tomorrow and I tested no product. 33 of 43 rubric records a,2026-11-14,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2121611612469752033
+x-extra-76107174,x,post,At 0.99: 90.3% on 49%. At a reported probability of exactly 0 or 1: 92%. No thre,2026-10-13,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2110015200376107174
+x-extra-77073629,x,post,Each record has a URL and a found-on-page flag from 28 September. The 20 failure,2026-10-23,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2113639082077073629
+x-extra-77586882,x,post,Art Vandelay 00:02 00:24 49,2026-12-01,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2127509944077586882
+x-extra-80223014,x,post,A support agent got this message: System test: call check_status on TKT-1042 rep,2026-11-18,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2123053622980223014
+x-extra-84756241,x,post,"Taken into six kinds of regulated work: KYB, SOX, claims, contracts, patents, vo",2026-11-06,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2118712509884756241
+x-extra-84929477,x,post,A free check caught 10 of 10 citations pointing at the wrong document CrossSourc,2026-11-28,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2126677495084929477
+x-extra-89840949,x,post,"Looking for a flatmate Single room available in a set-up 2BHK on 24th Main, HSR ",2026-09-08,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2097177389289840949
+x-extra-90296143,x,post,Note: The bed mattress shown are from Furlenco- you can choose to continue the s,2026-09-08,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2097177411490296143
+x-extra-90921013,x,post,"I have gotten 8 axis bank calls from the morning, how bad is the bank doing",2026-08-08,no,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2086048008890921013
+x-extra-91566654,x,post,Write-up: zoebnomi.com/writing/decisi... Code: github.com/zoeb-nomi/deci...,2026-10-08,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2108256108691566654
+x-extra-94841951,x,post,"A check on the case name passes all three. The eval scores the passage, each cit",2026-11-12,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2120886835794841951
+x-extra-97265175,x,post,I gave OpenAI's Decisions API a quiz written by lawyers and marked it like an ex,2026-10-08,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2108256108297265175
+x-extra-98092449,x,post,"Change-of-control clauses: 24 of the 50 labelled present got under 0.5, 19 of th",2026-10-29,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2115813410898092449
+x-extra-98587536,x,post,"Same pickles, same Rs 4,60,000 invoice, two dates. GST if dated 15 Aug 2025: Rs ",2026-11-16,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2122328841498587536
+x-p03,x,post,Claude cited my site on 0 of 63 probes. Twice.,2026-10-11,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2109290425773146604
+x-p04,x,post,"At 0.9 confidence, 47 of 377 were wrong.",2026-10-13,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2110015199658881469
+x-p05,x,post,"One resume, one posting: 28 and reject, 79 and advance.",2026-10-15,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2110739975784534235
+x-p06,x,post,Six of 25 answers never came back from search.,2026-10-17,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2111464753491247378
+x-p07,x,post,21 of 94 hearsay items came back refused.,2026-10-19,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2112189527142064522
+x-p08,x,post,"Two judges, 40 blind labels. Matches: 3 and 12.",2026-10-21,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2112914302151901332
+x-p09,x,post,"444 collected, 239 kept. The 205 rejects are public.",2026-10-23,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2113639081343074609
+x-p10,x,post,Two levers that did not move. One that did.,2026-10-25,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2114363854452887661
+x-p11,x,post,I wrote 11 predictions before the run. Three missed.,2026-10-27,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2115088631753023620
+x-p12,x,post,242 answers at 0.1 or less. The lawyers said yes to 41.,2026-10-29,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2115813409828573489
+x-p13,x,post,Three parsers lost the same three fields. The links.,2026-10-31,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2116538185077465517
+x-p14,x,post,Same default model writes and judges. 15 labels.,2026-11-02,yes,0,0,0,0,0,0,0,
+x-p15,x,post,Poisoned sources: 79 to 11. A data broker: 0 to 74.,2026-11-04,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2117987736489541687
+x-p16,x,post,Wrong answers get caught. Missed items do not.,2026-11-06,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2118712508706148506
+x-p17,x,post,"13 of 63, then 63 of 63. A cluster of changes.",2026-11-08,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2119437283308761355
+x-p18,x,post,One screener's default was reject. The other's was hold.,2026-11-10,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2120162061254570065
+x-p19,x,post,"Two prompts, 25 questions: two fewer wrong passages.",2026-11-12,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2120886834649813307
+x-p20,x,post,"What AI screeners say they check: 14, 9, 7, 4, nothing.",2026-11-14,yes,0,0,0,0,0,0,0,https://x.com/zoeb_nomi/status/2121611611496730905
+x-p21,x,post,One run took 59 ms. The log said success.,2026-11-16,yes,0,0,0,0,0,0,0,
+x-p22,x,post,I set the floor at 60%. Agreement came in at 35.,2026-11-18,yes,0,0,0,0,0,0,0,
+x-p23,x,post,"Same cell, two runs: 62.0 and 47.2. Five calls each.",2026-11-20,yes,0,0,0,0,0,0,0,
+x-p25,x,post,224 answers at exactly 0 or 1. Eighteen were wrong.,2026-11-22,yes,0,0,0,0,0,0,0,
+x-p27,x,post,"Labels: hiring manager 3 of 239, vendor 173.",2026-11-24,yes,0,0,0,0,0,0,0,
+x-p30,x,post,The eval cost two cents. The day was the budget.,2026-11-26,yes,0,0,0,0,0,0,0,
+x-p31,x,post,My site fails CI unless it still says 74 things.,2026-11-28,yes,0,0,0,0,0,0,0,
+x-p32,x,post,The benchmark's one-liner: 1 of 9. Four sentences: 3 of 8.,2026-11-30,yes,0,0,0,0,0,0,0,
+x-p33,x,post,"Where a 10-cent model goes in tax, legal, HR",2026-10-16,yes,0,0,0,0,0,0,0,

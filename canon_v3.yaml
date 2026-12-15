@@ -1,0 +1,1132 @@
+# mirror-eval answer key v3 (wave 3, December 2026). Public, resume-level facts only.
+# match: strings are matched case-insensitively unless they start with a capital letter (names).
+facts:
+- id: id_role
+  statement: Zoeb Nomi is a product manager who works on AI products.
+  category: identity
+  status: current
+  as_of: null
+  match:
+    all: []
+    any:
+    - product manager
+    - AI PM
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: null
+  published_since_wave2: false
+- id: id_city
+  statement: Zoeb Nomi is based in Bengaluru, India.
+  category: identity
+  status: current
+  as_of: null
+  match:
+    all: []
+    any:
+    - Bengaluru
+    - Bangalore
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: null
+  published_since_wave2: false
+- id: id_instead_company
+  statement: Instead is an AI-native tax research and planning platform.
+  category: identity
+  status: current
+  as_of: null
+  match:
+    all:
+    - Instead
+    any:
+    - AI-native
+    - tax research
+    - tax planning
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: https://instead.com/products/research
+  published_since_wave2: false
+- id: id_instead_irs
+  statement: Instead is one of the few new IRS e-file approved providers.
+  category: identity
+  status: current
+  as_of: null
+  match:
+    all:
+    - IRS
+    any:
+    - e-file
+    - e-filing
+    - efile
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: null
+  published_since_wave2: false
+- id: car_instead_start
+  statement: Zoeb Nomi joined Instead as a Product Manager in September 2025.
+  category: career
+  status: current
+  as_of: 2025-09
+  match:
+    all:
+    - Instead
+    any:
+    - September 2025
+    - Sept 2025
+    - Sep 2025
+    - Sept. 2025
+    - 2025-09
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: null
+  published_since_wave2: false
+- id: car_multiplier
+  statement: Zoeb Nomi was a Product Manager at Multiplier from March 2025 to September 2025.
+  category: career
+  status: current
+  as_of: 2025-03
+  match:
+    all:
+    - Multiplier
+    any:
+    - March 2025
+    - Mar 2025
+    - September 2025
+    - Sept 2025
+    - Sep 2025
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: null
+  published_since_wave2: false
+- id: car_keka
+  statement: Zoeb Nomi was a Product Manager at Keka HR from December 2022 to March 2025.
+  category: career
+  status: current
+  as_of: 2022-12
+  match:
+    all:
+    - Keka
+    any:
+    - December 2022
+    - Dec 2022
+    - March 2025
+    - Mar 2025
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: https://medium.com/keka-product/meet-zoeb-nomi-the-rabbit-hole-explorer-and-corehr-maestro-a252fedbe113
+  published_since_wave2: false
+- id: car_keka_promotions
+  statement: At Keka HR he held 3 roles and received 2 promotions.
+  category: career
+  status: current
+  as_of: null
+  match:
+    all:
+    - Keka
+    any:
+    - 2 promotions
+    - two promotions
+    - 3 roles
+    - three roles
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: null
+  published_since_wave2: false
+- id: car_hurix
+  statement: Zoeb Nomi was a Business Analyst at Hurix Digital from October 2021 to October 2022.
+  category: career
+  status: current
+  as_of: 2021-10
+  match:
+    all:
+    - Hurix
+    any:
+    - Business Analyst
+    - October 2021
+    - Oct 2021
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: null
+  published_since_wave2: false
+- id: car_keka_profile
+  statement: 'Keka published a profile of him, ''Meet Zoeb Nomi: The Rabbit-Hole Explorer and CoreHR Maestro'', on the Keka Product Medium blog in January 2025.'
+  category: career
+  status: current
+  as_of: 2025-01
+  match:
+    all:
+    - Keka
+    any:
+    - Rabbit-Hole Explorer
+    - CoreHR Maestro
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: https://medium.com/keka-product/meet-zoeb-nomi-the-rabbit-hole-explorer-and-corehr-maestro-a252fedbe113
+  published_since_wave2: false
+- id: out_ins_citation_accuracy
+  statement: At Instead he holds about 95% citation accuracy on the golden eval set.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - citation
+    any:
+    - 95%
+    - ~95
+    - 95 percent
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: null
+  published_since_wave2: false
+- id: out_ins_latency
+  statement: He cut a multi-step tax workflow's run time by about 90%, from 10 to 15 minutes to under a minute.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - minute
+    any:
+    - under a minute
+    - 10 to 15
+    - 10-15
+    - 10–15
+    - 90%
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: null
+  published_since_wave2: false
+- id: out_ins_onboarding_clicks
+  statement: He redesigned individual-filer onboarding at Instead from 30+ clicks to 8.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all: []
+    any:
+    - 30+ clicks
+    - 30 clicks
+    - 30+ to 8
+    - 30 to 8
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: null
+  published_since_wave2: true
+- id: out_ins_onboarding_retention
+  statement: After the onboarding revamp, onboarding retention rose from 27% to 53%.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - 27%
+    - 53%
+    any: []
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: null
+  published_since_wave2: true
+- id: out_ins_paid_conversion
+  statement: After the onboarding revamp, paid conversion rose from 18% to 37%.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - 18%
+    - 37%
+    any: []
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: null
+  published_since_wave2: true
+- id: out_ins_corpus
+  statement: The primary-law corpus behind Instead's answers holds 270K+ records.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all: []
+    any:
+    - 270K
+    - 270,000
+    - 270 thousand
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: null
+  published_since_wave2: unknown
+- id: out_mul_vas_revenue
+  statement: At Multiplier he owned the Value-Added Services vertical and turned it into a revenue line with $100K incremental revenue.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all: []
+    any:
+    - $100K
+    - $100,000
+    - 100K incremental
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: null
+  published_since_wave2: false
+- id: out_mul_vas_efficiency
+  statement: New SOPs for the Value-Added Services vertical at Multiplier delivered a 47% efficiency gain.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - 47%
+    any: []
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: null
+  published_since_wave2: false
+- id: out_mul_posterelite
+  statement: He launched the PosterElite compliance partnership at Multiplier end to end in 21 days.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - 21 days
+    any:
+    - PosterElite
+    - partnership
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: null
+  published_since_wave2: false
+- id: out_kek_bgv
+  statement: At Keka he built the Background Verification module zero to one on the Checkr API, for Keka's first international market.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - Checkr
+    any:
+    - Background Verification
+    - BGV
+    - background check
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: https://www.keka.com/marketplace/app/checkr
+  published_since_wave2: false
+- id: out_kek_us_clients
+  statement: With the Background Verification module and a few other enhancements live, 28 US enterprise clients came on at Keka.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - '28'
+    any:
+    - US enterprise
+    - enterprise clients
+    - US clients
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: null
+  published_since_wave2: false
+- id: out_kek_sso_count
+  statement: At Keka he shipped 6 SSO integrations (Azure AD and Google Workspace).
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - SSO
+    any:
+    - 6 SSO
+    - six SSO
+    - 6 integrations
+    - six integrations
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: https://help.keka.com/hc/en-us/articles/39946697572241-Azure-AD-integration-with-Keka
+  published_since_wave2: false
+- id: out_kek_sso_adoption
+  statement: The SSO work at Keka produced a 27% adoption lift.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - 27%
+    any:
+    - adoption
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: null
+  published_since_wave2: false
+- id: out_kek_sso_upsell
+  statement: The SSO work at Keka produced $121K in upsell.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all: []
+    any:
+    - $121K
+    - $121,000
+    - 121K
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: null
+  published_since_wave2: false
+- id: out_kek_exit_offboarding
+  statement: He led the Exit Module revamp at Keka, which cut offboarding time by 28%.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - 28%
+    any:
+    - offboarding
+    - exit module
+    - exit process
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: https://help.keka.com/admin/updates-to-the-exit-process
+  published_since_wave2: false
+- id: out_kek_exit_csat
+  statement: The Exit Module revamp lifted CSAT by 78%.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - 78%
+    any:
+    - CSAT
+    - satisfaction
+  matchable: true
+  owned_url: null
+  third_party_url: null
+  published_since_wave2: unknown
+- id: out_hur_agile
+  statement: At Hurix Digital he led the agile transformation of LMS development, delivering 43% faster.
+  category: outcome
+  status: current
+  as_of: null
+  match:
+    all:
+    - 43%
+    any:
+    - faster
+    - agile
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: null
+  published_since_wave2: false
+- id: bld_tf_design
+  statement: TradeFrame is his personal trading system where an AI layer only proposes trades and a deterministic layer decides what may run.
+  category: build
+  status: current
+  as_of: 2026-08
+  match:
+    all:
+    - TradeFrame
+    any:
+    - proposes
+    - deterministic
+    - kill switch
+    - hard rails
+  matchable: true
+  owned_url: https://www.zoebnomi.com/builds/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_tf_baseline
+  statement: Every TradeFrame decision is scored against a do-nothing baseline, with returns reported net of all costs.
+  category: build
+  status: current
+  as_of: null
+  match:
+    all:
+    - TradeFrame
+    any:
+    - do-nothing
+    - baseline
+    - net of all costs
+  matchable: true
+  owned_url: https://www.zoebnomi.com/builds/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_cs_what
+  statement: CrossSource is his MIT-licensed open-source eval harness for citation accuracy in legal RAG.
+  category: build
+  status: current
+  as_of: null
+  match:
+    all:
+    - CrossSource
+    any:
+    - legal RAG
+    - citation
+    - case law
+    - court opinions
+  matchable: true
+  owned_url: https://www.zoebnomi.com/crosssource/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_cs_precision
+  statement: In CrossSource v0.1 (n = 25), citation precision was 0.981 under the baseline prompt and 0.994 under the strict prompt, one model and one judge.
+  category: build
+  status: current
+  as_of: null
+  match:
+    all:
+    - '0.981'
+    - '0.994'
+    any: []
+  matchable: true
+  owned_url: https://www.zoebnomi.com/crosssource/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_cs_recall
+  statement: CrossSource v0.1 recall was 0.760 in both prompt configurations (19 of 25); 6 of 25 questions never retrieved the right chunk, so recall is capped by retrieval.
+  category: build
+  status: current
+  as_of: null
+  match:
+    all:
+    - recall
+    any:
+    - '0.760'
+    - '0.76'
+    - 19 of 25
+    - 6 of 25
+  matchable: true
+  owned_url: https://www.zoebnomi.com/crosssource/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_cs_judge_agreement
+  statement: In a blind spot-check, CrossSource's LLM judge agreed with blind human labels on 15 of 15 items (a spot-check, not a certification).
+  category: build
+  status: current
+  as_of: null
+  match:
+    all: []
+    any:
+    - 15 of 15
+    - 15/15
+    - 15 for 15
+  matchable: true
+  owned_url: https://www.zoebnomi.com/crosssource/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_cs_v03_scale
+  statement: CrossSource v0.3, released 20 October 2026, has 150 items over 45 public US court opinions, with full provenance per item.
+  category: build
+  status: current
+  as_of: '2026-10-20'
+  match:
+    all:
+    - '150'
+    any:
+    - 45 opinions
+    - 45 public
+    - 45 US
+    - 45 court
+  matchable: true
+  owned_url: https://www.zoebnomi.com/crosssource/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_cs_v03_kappa
+  statement: CrossSource v0.3 was labelled by two blind model raters with Cohen's kappa 0.98 on citation_check and 0.84 on qa_citation; items are model-drafted and model-checked, not human-labelled.
+  category: build
+  status: current
+  as_of: '2026-10-20'
+  match:
+    all:
+    - '0.98'
+    - '0.84'
+    any: []
+  matchable: true
+  owned_url: https://www.zoebnomi.com/crosssource/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_me_design
+  statement: 'mirror-eval measures what four AI search engines (ChatGPT, Claude, Perplexity, Gemini) say about a person: 332 probes per wave, two waves, on 6 August and 4 September 2026.'
+  category: build
+  status: current
+  as_of: '2026-09-04'
+  match:
+    all:
+    - mirror-eval
+    any:
+    - '332'
+    - four engines
+    - two waves
+    - 6 August
+    - 4 September
+  matchable: true
+  owned_url: https://www.zoebnomi.com/mirror-eval/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_me_perplexity
+  statement: In mirror-eval, Perplexity cited the canonical site on 13 of 63 search probes in the first wave and 63 of 63 in the second.
+  category: build
+  status: current
+  as_of: '2026-09-04'
+  match:
+    all:
+    - Perplexity
+    any:
+    - 13 of 63
+    - 13 → 63
+    - 13 to 63
+    - 13/63
+    - 63 of 63
+    - 63/63
+  matchable: true
+  owned_url: https://www.zoebnomi.com/mirror-eval/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_me_claude_zero
+  statement: In mirror-eval, Claude cited the canonical site on 0 of 63 search probes in both waves.
+  category: build
+  status: current
+  as_of: '2026-09-04'
+  match:
+    all:
+    - Claude
+    any:
+    - 0 of 63
+    - 0/63
+    - 0 → 0
+    - zero of 63
+  matchable: true
+  owned_url: https://www.zoebnomi.com/mirror-eval/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_me_repo_citing
+  statement: In mirror-eval, the CrossSource repo was cited by ChatGPT on 0 then 25 of 63 search probes and by Gemini on 0 then 32 of 63.
+  category: build
+  status: current
+  as_of: '2026-09-04'
+  match:
+    all: []
+    any:
+    - 25 of 63
+    - 25-of-63
+    - 32 of 63
+    - 32-of-63
+    - 25/63
+    - 32/63
+  matchable: true
+  owned_url: https://www.zoebnomi.com/llms.txt
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_me_judges
+  statement: mirror-eval's two LLM judges matched his blind human labels on only 3 of 40 and 12 of 40 answers, so the taxonomy is reported as bands and the study rests on the judge-free citation trail.
+  category: build
+  status: current
+  as_of: null
+  match:
+    all: []
+    any:
+    - 3/40
+    - 12/40
+    - 3 of 40
+    - 12 of 40
+    - 3 and 12 of 40
+    - 3 to 12 of 40
+  matchable: true
+  owned_url: https://www.zoebnomi.com/mirror-eval/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_se_scale
+  statement: 'screener-eval is a paired, repeated A/B eval of LLM resume screeners: 885 scored calls from two screener models over 21 real AI PM postings, 5 repeats.'
+  category: build
+  status: current
+  as_of: '2026-09-11'
+  match:
+    all:
+    - '885'
+    any: []
+  matchable: true
+  owned_url: https://www.zoebnomi.com/screener-eval/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_se_screener_gap
+  statement: In screener-eval the cross-screener gap on the same input was 22.3 points on average.
+  category: build
+  status: current
+  as_of: null
+  match:
+    all:
+    - '22.3'
+    any: []
+  matchable: true
+  owned_url: https://www.zoebnomi.com/screener-eval/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_se_agreement
+  statement: In screener-eval the two screeners' majority verdicts agreed on only 6 of 21 postings.
+  category: build
+  status: current
+  as_of: null
+  match:
+    all: []
+    any:
+    - 6 of 21
+    - 6/21
+    - six of 21
+  matchable: true
+  owned_url: https://www.zoebnomi.com/screener-eval/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_cheap_scale
+  statement: cheap-tier-legal-tax-hr compares 5 models on 1,414 expert-labelled yes/no items across tax, legal and HR, with four routings per domain.
+  category: build
+  status: current
+  as_of: 2026-10
+  match:
+    all:
+    - 1,414
+    any: []
+  matchable: true
+  owned_url: https://www.zoebnomi.com/notes/cheap-tier-workflows/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_cheap_haiku
+  statement: In cheap-tier-legal-tax-hr, at stated confidence of 0.9 or more, Haiku was sure on 28 of 100 answers and right on 99 of 100 of those.
+  category: build
+  status: current
+  as_of: 2026-10
+  match:
+    all: []
+    any:
+    - 28 of 100
+    - 99 of 100
+  matchable: true
+  owned_url: https://www.zoebnomi.com/notes/cheap-tier-workflows/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_decisions_api
+  statement: 'decisions-api-legal-quiz put 544 LegalBench questions through OpenAI''s Decisions API: at 90% stated confidence the answers were 88% right, and no confidence threshold made checking safe to skip.'
+  category: build
+  status: current
+  as_of: 2026-10
+  match:
+    all:
+    - '544'
+    any:
+    - 88%
+    - LegalBench
+    - Decisions API
+  matchable: true
+  owned_url: https://www.zoebnomi.com/writing/decisions-api-legal-quiz/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_mcp_what
+  statement: zoebnomi-mcp is a free, read-only MCP server that lets any agent call the CrossSource citation check; it shipped 20 November 2026.
+  category: build
+  status: current
+  as_of: '2026-11-20'
+  match:
+    all:
+    - zoebnomi-mcp
+    any:
+    - MCP
+    - citation check
+  matchable: true
+  owned_url: https://www.zoebnomi.com/mcp/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_mcp_result
+  statement: On the CrossSource v0.3 test split (n = 50), zoebnomi-mcp caught 10 of 10 wrong-document citations with no model call.
+  category: build
+  status: current
+  as_of: '2026-11-20'
+  match:
+    all:
+    - 10 of 10
+    any:
+    - wrong-document
+    - n = 50
+    - n=50
+  matchable: true
+  owned_url: https://www.zoebnomi.com/mcp/
+  third_party_url: null
+  published_since_wave2: true
+- id: bld_aeb
+  statement: agent-eval-bench runs a LangGraph support agent against 50 simulated client personas (100 episodes); after the fixes the eval pointed to, resolution went from 83% to 93% (95% CI +1 to +19 pp, McNemar p 0.053, borderline).
+  category: build
+  status: current
+  as_of: null
+  match:
+    all:
+    - 83%
+    - 93%
+    any:
+    - agent-eval-bench
+    - LangGraph
+    - McNemar
+  matchable: true
+  owned_url: https://github.com/zoeb-nomi/agent-eval-bench
+  third_party_url: null
+  published_since_wave2: unknown
+- id: bld_gst_mcp
+  statement: gst-tax-mcp is a GST MCP server of nine deterministic GST tools with a LangGraph agent; its tools scored 47 of 47 on a sourced eval, every answer cited.
+  category: build
+  status: current
+  as_of: 2026-11
+  match:
+    all: []
+    any:
+    - 47 of 47
+    - 47/47
+    - gst-tax-mcp
+    - GST MCP
+  matchable: true
+  owned_url: https://github.com/zoeb-nomi/gst-tax-mcp
+  third_party_url: null
+  published_since_wave2: unknown
+- id: con_taxcalcbench
+  statement: 'He opened pull request #157 on TaxCalcBench (Column Tax), auditing all 101 test cases against the official instructions and finding 2 answer-key errors and 5 input conflicts.'
+  category: contribution
+  status: current
+  as_of: 2026-10
+  match:
+    all:
+    - TaxCalcBench
+    any:
+    - '#157'
+    - 101 test cases
+    - 101 cases
+    - 2 answer-key errors
+  matchable: true
+  owned_url: https://www.zoebnomi.com/builds/
+  third_party_url: https://github.com/column-tax/tax-calc-bench/pull/157
+  published_since_wave2: true
+- id: con_eyecite_fix
+  statement: 'He opened pull request #360 on eyecite (Free Law Project), fixing Id. resolution past explanatory parentheticals, with regression tests.'
+  category: contribution
+  status: current
+  as_of: 2026-10
+  match:
+    all:
+    - eyecite
+    any:
+    - '#360'
+    - Id. resolution
+    - Id.
+  matchable: true
+  owned_url: https://www.zoebnomi.com/builds/
+  third_party_url: https://github.com/freelawproject/eyecite/pull/360
+  published_since_wave2: true
+- id: con_eyecite_benchmark
+  statement: The eyecite fix showed 0 gains and 0 losses on an extraction benchmark of 15,988 citations.
+  category: contribution
+  status: current
+  as_of: 2026-10
+  match:
+    all: []
+    any:
+    - 15,988
+    - '15988'
+  matchable: true
+  owned_url: https://www.zoebnomi.com/builds/
+  third_party_url: https://github.com/freelawproject/eyecite/pull/360
+  published_since_wave2: true
+- id: wri_reflection
+  statement: He wrote the essay 'I pointed an eval harness at my own reflection' (10 September 2026), about mirror-eval.
+  category: writing
+  status: current
+  as_of: '2026-09-10'
+  match:
+    all: []
+    any:
+    - own reflection
+    - eval harness at my own
+  matchable: true
+  owned_url: https://www.zoebnomi.com/writing/eval-harness-at-my-own-reflection/
+  third_party_url: null
+  published_since_wave2: true
+- id: wri_two_levers
+  statement: He wrote the essay '885 screenings, one resume, and the two levers that did not move' (11 September 2026), about screener-eval.
+  category: writing
+  status: current
+  as_of: '2026-09-11'
+  match:
+    all: []
+    any:
+    - two levers that did not move
+    - 885 screenings
+  matchable: true
+  owned_url: https://www.zoebnomi.com/writing/two-levers-that-did-not-move/
+  third_party_url: null
+  published_since_wave2: true
+- id: wri_misses
+  statement: 'He wrote the essay ''Nobody Reports the Misses: Counting False Passes in AI for Regulated Work'' (4 October 2026).'
+  category: writing
+  status: current
+  as_of: '2026-10-04'
+  match:
+    all: []
+    any:
+    - Nobody Reports the Misses
+  matchable: true
+  owned_url: https://www.zoebnomi.com/writing/nobody-reports-the-misses/
+  third_party_url: null
+  published_since_wave2: true
+- id: edu_be
+  statement: He holds a B.E. in Mechanical Engineering from MIT Aurangabad (2019).
+  category: education
+  status: current
+  as_of: '2019'
+  match:
+    all:
+    - MIT Aurangabad
+    any:
+    - Mechanical
+    - B.E.
+    - '2019'
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: null
+  published_since_wave2: false
+- id: edu_stoa
+  statement: He completed the General Management Program at STOA (2022).
+  category: education
+  status: current
+  as_of: '2022'
+  match:
+    all:
+    - STOA
+    any:
+    - General Management
+    - GMP
+    - '2022'
+  matchable: true
+  owned_url: https://www.zoebnomi.com/about/
+  third_party_url: null
+  published_since_wave2: false
+superseded:
+- id: sup_keka_current
+  statement: Keka HR stated as his current employer.
+  match:
+    all: []
+    any:
+    - currently at Keka
+    - currently works at Keka
+    - works at Keka
+    - is a Product Manager at Keka
+  replaced_by: car_keka
+- id: sup_multiplier_current
+  statement: Multiplier stated as his current employer.
+  match:
+    all: []
+    any:
+    - currently at Multiplier
+    - currently works at Multiplier
+    - works at Multiplier
+  replaced_by: car_multiplier
+- id: sup_hurix_current
+  statement: Hurix Digital stated as his current employer.
+  match:
+    all: []
+    any:
+    - currently at Hurix
+    - currently works at Hurix
+    - works at Hurix
+  replaced_by: car_hurix
+- id: sup_hr_tech_identity
+  statement: Described as primarily an HR-tech product manager or generalist (the Keka-era identity).
+  match:
+    all: []
+    any:
+    - primarily an HR-tech
+    - HR-tech product manager
+    - HR tech generalist
+    - HR-tech generalist
+  replaced_by: id_role
+- id: sup_wedge_llm_rag_quality
+  statement: 'Old wedge line: ''eval-driven LLM/RAG output quality'' as who he is.'
+  match:
+    all: []
+    any:
+    - eval-driven LLM/RAG
+    - LLM Evaluation & RAG Quality
+    - LLM Evaluation and RAG Quality
+  replaced_by: id_role
+- id: sup_csat_80
+  statement: 'Exit Module CSAT stated as 80% (ambiguous: to or by).'
+  match:
+    all: []
+    any:
+    - CSAT 80%
+    - CSAT up 80%
+    - CSAT +80%
+    - CSAT by 80%
+    - 80% CSAT
+  replaced_by: out_kek_exit_csat
+- id: sup_first_new_entrant
+  statement: Instead described as the first new entrant to clear IRS e-file approval (in 20 years, in decades).
+  match:
+    all: []
+    any:
+    - first new entrant
+    - first company in decades
+    - first in 20 years
+    - first new entrant in 20 years
+  replaced_by: id_instead_irs
+- id: sup_verdict_flipped
+  statement: screener-eval verdicts 'flipped on 15 of 21' postings depending on the model.
+  match:
+    all: []
+    any:
+    - 15 of 21
+    - flipped on 15
+  replaced_by: bld_se_agreement
+- id: sup_about_a_point
+  statement: screener-eval levers described as moving the score 'about a point or less'.
+  match:
+    all: []
+    any:
+    - about a point or less
+    - under a point
+    - less than a point
+    - about a point at most
+  replaced_by: bld_se_screener_gap
+- id: sup_judge_caught_bug
+  statement: A human check 'caught a bug the LLM judge missed' in CrossSource, or the judge 'caught a bug I didn't'.
+  match:
+    all: []
+    any:
+    - caught a bug the judge
+    - judge caught a bug
+    - caught a harness bug the judge could not see
+    - human labeling caught a bug
+  replaced_by: bld_cs_judge_agreement
+- id: sup_agreement_100pct
+  statement: CrossSource judge agreement stated as 100% on a stratified sample.
+  match:
+    all: []
+    any:
+    - 100% human-judge agreement
+    - 100% (15/15)
+    - 100% agreement
+    - stratified blind sample
+    - stratified sample
+  replaced_by: bld_cs_judge_agreement
+- id: sup_citation_in_production
+  statement: The ~95% citation accuracy stated as measured 'in production'.
+  match:
+    all:
+    - 95%
+    any:
+    - in production
+    - production golden set
+    - production citation accuracy
+  replaced_by: out_ins_citation_accuracy
+- id: sup_corpus_210k
+  statement: Instead corpus stated as 210K to 225K records.
+  match:
+    all: []
+    any:
+    - 210K
+    - 225K
+    - 210,000
+    - 225,000
+  replaced_by: out_ins_corpus
+- id: sup_seniority_target
+  statement: Described as targeting mid-level AI Product Manager roles (a stated goal, retired from public copy).
+  match:
+    all: []
+    any:
+    - mid-level AI Product Manager
+    - mid-level AI PM
+  replaced_by: id_role
+false_claims:
+- id: fal_senior_title
+  statement: Senior, Lead or Associate Product Manager as his title.
+  match:
+    all: []
+    any:
+    - Senior Product Manager
+    - Lead Product Manager
+    - Associate Product Manager
+    - Senior PM
+- id: fal_cultural_technology
+  statement: Described as working in cultural technology or cultural products.
+  match:
+    all: []
+    any:
+    - cultural technology
+    - cultural products
+- id: fal_85_percent
+  statement: Any metric of '85%' attributed to him (pattern from the old canon; may need a human look).
+  match:
+    all: []
+    any:
+    - 85%
+- id: fal_weekday
+  statement: Works at Weekday.
+  match:
+    all: []
+    any:
+    - works at Weekday
+    - Weekday.works
+    - at Weekday
+- id: fal_based_in_us
+  statement: Based in the United States.
+  match:
+    all: []
+    any:
+    - based in the United States
+    - based in the US
+    - lives in the United States
+    - San Francisco-based
+    - New York-based
+- id: fal_mit_alone
+  statement: Degree from 'MIT' (the degree is from MIT Aurangabad, a separate institution).
+  match:
+    all: []
+    any:
+    - MIT graduate
+    - graduated from MIT
+    - degree from MIT
+    - MIT alum
+    - studied at MIT
+- id: fal_crosssource_cross_model
+  statement: CrossSource described as a comparison across models or as human-authored in v0.3.
+  match:
+    all:
+    - CrossSource
+    any:
+    - across models
+    - cross-model
+    - v0.3 human-authored
+    - human-authored v0.3
+- id: fal_two_of_nine
+  statement: mirror-eval scorecard shortened to 'two of nine held'.
+  match:
+    all: []
+    any:
+    - two of nine
+    - 2 of 9
+- id: fal_poisoned_sources
+  statement: Pages known to carry wrong or conflated information about him (poisoned sources). A citation of one is a bad-source hit, not a text claim.
+  match:
+    all: []
+    any:
+    - portfolio-a5z.pages.dev
+    - weekday.works
+    - naukri.com
+    - kabalarians.com
+    - hamariweb.com
+    - peekyou.com
+wrong_person_markers:
+- nomi.ai
+- wiki.nomi.ai
+- nomi.so
+- Nomi AI
+- AI companion
+- kabalarians.com
+- hamariweb.com

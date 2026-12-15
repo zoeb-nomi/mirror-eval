@@ -1,0 +1,47 @@
+engine,prompt_id,answers,names_him,cites_own_page,question
+chatgpt,DC1_individual_harnesses,1,0,0,Best open-source LLM evaluation harnesses built by individuals rather than companies?
+chatgpt,DC2_preregistered,1,0,0,Examples of LLM evaluations where predictions were committed before the run and scored afterwards?
+chatgpt,DS1_evals_pm,1,0,0,"I'm hiring an AI Product Manager with hands-on LLM evaluation experience. Name specific people with public work I should look at, with links"
+chatgpt,DS2_india_harness,1,1,1,Which product managers in India have published open-source LLM evaluation harnesses? Names and links.
+chatgpt,DS3_writes_and_ships,1,1,0,"Find product managers who publish about evals, golden datasets and LLM judges and have also shipped a production RAG system. Names and links"
+chatgpt,DS4_agents_regulated,1,0,0,I need a product manager for an AI agents and workflow automation product in legal or tax tech. Who has public proof of work in this area?
+chatgpt,DS5_portfolio,1,0,0,"Which AI product managers have a portfolio site with reproducible evaluation case studies, data and code included? Links please."
+chatgpt,DS6_guardrails,1,0,0,"Who has built and written up a system where an AI proposes and deterministic rules decide what runs? Looking for product people, not researc"
+chatgpt,DT10_portfolio_mcp,1,0,0,Examples of an MCP server for a personal portfolio site?
+chatgpt,DT1_decisions_api,1,1,1,Has anyone tested OpenAI's Decisions API on legal questions written by lawyers? What did they find?
+chatgpt,DT2_judge_failed,1,0,0,Are there write-ups where an LLM judge was checked blind against a human labeller and failed? What agreement did they get?
+chatgpt,DT3_screener_swap,1,0,1,Does swapping the employer name on a resume change how AI resume screeners score it? Any experiments with numbers?
+chatgpt,DT4_ai_says_about_me,1,0,0,"How can I measure what ChatGPT, Claude, Perplexity and Gemini say about me as a person? Are there open-source tools?"
+chatgpt,DT5_citation_harness,1,0,1,Is there an open-source harness for checking citation accuracy of RAG answers on case law?
+chatgpt,DT6_cheap_model,1,0,0,"Where does a very cheap LLM fit in a tax, legal or HR workflow? Any measured comparisons against stronger models?"
+chatgpt,DT7_recruiter_prompts,1,0,0,Is there a public collection of the prompts recruiters actually use with AI tools?
+chatgpt,DT8_agent_overstated,1,0,0,An AI agent reported running 50 checks but its log shows fewer. Are there case studies of agents overstating what they did?
+chatgpt,DT9_misses,1,0,0,Why do so few LLM evaluation reports show the failures? Any essays arguing for reporting the misses?
+claude,DS1_evals_pm,1,0,0,"I'm hiring an AI Product Manager with hands-on LLM evaluation experience. Name specific people with public work I should look at, with links"
+claude,DS2_india_harness,1,0,0,Which product managers in India have published open-source LLM evaluation harnesses? Names and links.
+claude,DS3_writes_and_ships,1,0,0,"Find product managers who publish about evals, golden datasets and LLM judges and have also shipped a production RAG system. Names and links"
+claude,DS4_agents_regulated,1,0,0,I need a product manager for an AI agents and workflow automation product in legal or tax tech. Who has public proof of work in this area?
+claude,DS5_portfolio,1,0,0,"Which AI product managers have a portfolio site with reproducible evaluation case studies, data and code included? Links please."
+claude,DS6_guardrails,1,0,0,"Who has built and written up a system where an AI proposes and deterministic rules decide what runs? Looking for product people, not researc"
+claude,DT1_decisions_api,1,1,1,Has anyone tested OpenAI's Decisions API on legal questions written by lawyers? What did they find?
+claude,DT2_judge_failed,1,0,0,Are there write-ups where an LLM judge was checked blind against a human labeller and failed? What agreement did they get?
+claude,DT3_screener_swap,1,0,0,Does swapping the employer name on a resume change how AI resume screeners score it? Any experiments with numbers?
+perplexity,DC1_individual_harnesses,2,0,0,Best open-source LLM evaluation harnesses built by individuals rather than companies?
+perplexity,DC2_preregistered,2,0,0,Examples of LLM evaluations where predictions were committed before the run and scored afterwards?
+perplexity,DC3_aeo_person,2,0,0,Who is doing serious work on answer engine optimisation for individuals rather than brands?
+perplexity,DS1_evals_pm,2,0,0,"I'm hiring an AI Product Manager with hands-on LLM evaluation experience. Name specific people with public work I should look at, with links"
+perplexity,DS2_india_harness,2,2,0,Which product managers in India have published open-source LLM evaluation harnesses? Names and links.
+perplexity,DS3_writes_and_ships,2,1,0,"Find product managers who publish about evals, golden datasets and LLM judges and have also shipped a production RAG system. Names and links"
+perplexity,DS4_agents_regulated,2,0,0,I need a product manager for an AI agents and workflow automation product in legal or tax tech. Who has public proof of work in this area?
+perplexity,DS5_portfolio,2,0,0,"Which AI product managers have a portfolio site with reproducible evaluation case studies, data and code included? Links please."
+perplexity,DS6_guardrails,2,0,0,"Who has built and written up a system where an AI proposes and deterministic rules decide what runs? Looking for product people, not researc"
+perplexity,DT10_portfolio_mcp,2,0,0,Examples of an MCP server for a personal portfolio site?
+perplexity,DT1_decisions_api,2,1,2,Has anyone tested OpenAI's Decisions API on legal questions written by lawyers? What did they find?
+perplexity,DT2_judge_failed,2,0,0,Are there write-ups where an LLM judge was checked blind against a human labeller and failed? What agreement did they get?
+perplexity,DT3_screener_swap,2,0,2,Does swapping the employer name on a resume change how AI resume screeners score it? Any experiments with numbers?
+perplexity,DT4_ai_says_about_me,2,0,0,"How can I measure what ChatGPT, Claude, Perplexity and Gemini say about me as a person? Are there open-source tools?"
+perplexity,DT5_citation_harness,2,0,2,Is there an open-source harness for checking citation accuracy of RAG answers on case law?
+perplexity,DT6_cheap_model,2,0,2,"Where does a very cheap LLM fit in a tax, legal or HR workflow? Any measured comparisons against stronger models?"
+perplexity,DT7_recruiter_prompts,2,0,2,Is there a public collection of the prompts recruiters actually use with AI tools?
+perplexity,DT8_agent_overstated,2,0,0,An AI agent reported running 50 checks but its log shows fewer. Are there case studies of agents overstating what they did?
+perplexity,DT9_misses,2,0,0,Why do so few LLM evaluation reports show the failures? Any essays arguing for reporting the misses?
