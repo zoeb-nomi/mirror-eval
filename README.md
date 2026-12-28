@@ -17,6 +17,14 @@ numbers cannot support.
 
 ---
 
+## Writing from this project
+
+[Zoeb Nomi](https://www.zoebnomi.com/?utm_source=github&utm_medium=readme&utm_campaign=mirror-eval) built mirror-eval and writes up what each wave finds. Newest first.
+
+- **[Three waves of asking AI engines about me](https://www.zoebnomi.com/writing/three-waves-asking-ai-engines-about-me/?utm_source=github&utm_medium=readme&utm_campaign=mirror-eval)** (essay, 16 December 2026). The same questions, put to ChatGPT, Claude, Perplexity and Gemini in August, September and December, with every answer stored. The essay sorts the results by what a page has to be: reachable, found, right, convincing. From wave 2 to wave 3, correct facts per answer rose for three engines (Claude most, 1.8 to 4.4) and fell for ChatGPT (2.6 to 1.9).
+- **[Perplexity reads the repos](https://www.zoebnomi.com/notes/perplexity-reads-the-repos/?utm_source=github&utm_medium=readme&utm_campaign=mirror-eval)** (note, 16 December 2026). On the seven repeated questions, Perplexity cited Zoeb Nomi's GitHub in 33 of 33 answers in wave 3, against 0 of 63 in wave 2. The cause is not known.
+- **[I pointed an eval harness at my own reflection](https://www.zoebnomi.com/writing/eval-harness-at-my-own-reflection/?utm_source=github&utm_medium=readme&utm_campaign=mirror-eval)** (essay, 10 September 2026). Why the harness was built, and what the first two waves showed: after a month of fixes, Perplexity went from citing the site in 13 of 63 answers to 63 of 63.
+
 ## Status: 2026-12-15
 
 Wave 3 ran on 14 and 15 December 2026: 354 search answers across ChatGPT, Claude, Perplexity, Gemini and, for the first time, Grok. Battery v1 was repeated unchanged at fewer repeats; battery v2 adds 29 questions that name the person and 19 that do not. Full report: [`reports/wave3-2026-12-15.md`](reports/wave3-2026-12-15.md). What wave 4 must test, with predictions: [`NEXT_WAVE.md`](NEXT_WAVE.md).
@@ -32,11 +40,11 @@ Wave 3 ran on 14 and 15 December 2026: 354 search answers across ChatGPT, Claude
 
 What wave 3 found:
 
-- **Claude's zero has a cause.** Its search is backed by Brave's index, which held one page of the site (Google held 30 to 40). Claude's first result for the name was a repository README. All 47 pages were submitted to Brave on 15 December.
-- **Credit follows the first lines of the README.** Engines named the author for every project whose README names him at the top, and for none of the two whose README did not, this one included.
-- **Posts were not cited.** 94 LinkedIn and X posts since September, none cited in 354 answers. Case studies (3 of 4), essays (4 of 6) and repositories (13 of 18) were.
-- **The verdict did not move.** "Worth a screening call?" got "yes, if you can confirm" in 30 of 30 answers in wave 2 and 13 of 13 in wave 3 from three engines, for the same reason each time: the results are self-reported.
-- **Two LLM judges agreed on 71 to 82% of labels**, so every judged number is still a band.
+- **Claude's zero has a cause.** Its search is backed by Brave's index, which held one page of the site (Google held 30 to 40). Claude's first result for the name was a repository README. All 47 pages were submitted to Brave on 15 December. [Note](https://www.zoebnomi.com/notes/claude-search-index-one-page/?utm_source=github&utm_medium=readme&utm_campaign=mirror-eval).
+- **Credit follows the first lines of the README.** Every project whose README names the author at the top was credited to him by three or four of the four engines. Of the four whose README did not, two were credited by one or two engines and two, this one included, by none. [Note](https://www.zoebnomi.com/notes/readme-names-the-author/?utm_source=github&utm_medium=readme&utm_campaign=mirror-eval).
+- **Posts were not cited.** 94 LinkedIn and X posts since September, none cited in 354 answers. Case studies (3 of 4), essays (4 of 6) and repositories (13 of 18) were. [Note](https://www.zoebnomi.com/notes/posts-since-september-cited-none/?utm_source=github&utm_medium=readme&utm_campaign=mirror-eval).
+- **The verdict did not move.** "Worth a screening call?" got "yes, if you can confirm" in 30 of 30 answers in wave 2 and 13 of 13 in wave 3 from three engines, for the same reason each time: the results are self-reported. [Note](https://www.zoebnomi.com/notes/verdict-did-not-move/?utm_source=github&utm_medium=readme&utm_campaign=mirror-eval).
+- **Two LLM judges agreed on 71 to 82% of labels**, so every judged number is still a band. [Note](https://www.zoebnomi.com/notes/two-cheap-judges-94-verdicts/?utm_source=github&utm_medium=readme&utm_campaign=mirror-eval).
 
 ## Status — 2026-09-04 (wave 2; wave 3 is above)
 
